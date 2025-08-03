@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="icon" type="png" href="https://cdn-icons-png.flaticon.com/128/330/330439.png">
+    <title>Historical Places In India</title>
+    <style>
+        body{
+            margin: 0px;
+            text-align: center; 
+            background-color: gray;
+        }
+        #header{ 
+            width: 100%;
+            padding: 20px;
+            position: fixed;
+            top: 0px;
+            color: black ;
+            background-color:aquamarine; 
+            font-family:'Poppins', sans-serif;
+            font-size: 40px;
+            font-weight: bolder;     
+        }
+        #Maindiv{
+            margin-top: 100px;
+            margin-bottom: 60px;
+            display:flex;
+            flex-wrap: wrap;
+            border-radius: 2px;
+        }
+        .box{
+            width: 360px;
+            margin: 16px auto;
+            border: 1px solid rgb(173, 156, 156);
+            background-image: linear-gradient(180deg, #e1c7d8e0 50px, #edd7e5c4 100%);
+            background-color: blanchedalmond;
+            transition: box-shadow 0.8s;
+        }
+        .box:hover{
+            box-shadow:5px 5px 10px rgb(184, 179, 179) , -5px -5px 10px rgb(185, 189, 184) ;
+        }
+        h2{
+            font-family: 'Poppins', sans-serif;
+        }
+        img{
+            width: 300px;
+            height: 220px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+        p{
+            margin: 5px;
+            padding: 20px;
+            font-family:  'Poppins', sans-serif;
+            font-weight: 590px;
+        }
+        p>label{
+            font-weight: 600;
+            font-size:larger;
+        }
+        button{
+            padding: 8px;
+            margin-bottom: 40px;
+            border-radius: 6px;
+            border: 1px solid rgb(20, 18, 18);
+            font-weight: 200;
+            background-image: linear-gradient(180deg,#c2e0bfe0 25%, #e5c7bde0 50%, #e0afcec4 100%);
+        }
+        #footer{
+            width: 100vw;
+            position: fixed;
+            bottom: 0px;
+            padding: 10px;
+            font-size:large;
+            font-family:'Arial Narrow Bold', sans-serif;
+            background-color:#ffb3e3d9;
+        }
+        button:hover{
+            transform: scale(108%);
+            transition: 0.8s;
+            border: 1px solid rgb(39, 30, 30);
+            rotate: 360deg ;
+        }
+        header::after{
+            content:"Historical Places In India";
+        }
+    </style>
+</head>
+<body>
+    <header id="header"></header>
+    <div id="Maindiv">
+        <div class="box">
+           <h2>Taj Mahal</h2>
+           <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dGFqJTIwbWFoYWx8ZW58MHx8MHx8fDA%3D">
+           <p>The <label>Taj Mahal</label> is an ivory-white marble mausoleum on the south bank of the Yamuna river in the Indian city of Agra.
+            It was commissioned in 1632 by the Mughal emperor, Shah Jahan (reigned from 1628 to 1658), to house the tomb of his favourite wife, Mumtaz Mahal.</p>
+            <a href="https://en.wikipedia.org/wiki/Taj_Mahal" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Red Fort</h2>
+            <img src="https://plus.unsplash.com/premium_photo-1661919589683-f11880119fb7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVkJTIwZm9ydHxlbnwwfHwwfHx8MA%3D%3D">
+            <p>The <label>Red Fort</label> Complex was built as the palace fort of Shahjahanabad – the new capital of the fifth Mughal Emperor of India, Shah Jahan. Named for its massive enclosing walls of red sandstone, 
+            it is adjacent to an older fort, the Salimgarh, built by Islam Shah Suri in 1546, with which it forms the Red Fort Complex.</p>
+            <a href="https://en.wikipedia.org/wiki/Red_Fort" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Ajanta and Ellora Caves</h2>
+            <img src="https://images.unsplash.com/photo-1620558601903-9f2441730121?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fEFqYW50YSUyMGFuZCUyMEVsbG9yYSUyMENhdmVzfGVufDB8fDB8fHww">
+            <p>The <label>Ajanta – Ellora caves </label>have evolved during the period 2nd century BC to 6th Century AD. The paintings and sculptures of Ajanta and Ellora caves are UNESCO World Heritage Sites since 1983 
+            and are considered masterpieces of Buddhist religious art that have had a great influence in the development of art in India.</p>
+            <a href="https://en.wikipedia.org/wiki/Ajanta_Caves" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Gateway of India</h2>
+            <img src="https://media.istockphoto.com/id/172371293/photo/gateway-to-india.webp?b=1&s=170667a&w=0&k=20&c=uv7H_hxrxkN9vUW4d3exiV-MW9Nuldu5eMwFqO7mKtM=">
+            <p>Built in Indo-Saracenic style, the foundation stone for the <label>Gateway of India</label> was laid on 31 March 1911. The structure is an arch made of basalt, 26 metres (85 feet) high. The final design of George Wittet was sanctioned in 1914
+            and the construction of the monument was completed in 1924.</p>
+            <a href="https://en.wikipedia.org/wiki/India_Gate" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Qutub Minar</h2>
+            <img src="https://media.istockphoto.com/id/155269887/photo/wide-view-of-the-qutub-minar-ruins-packed-with-tourists.webp?b=1&s=170667a&w=0&k=20&c=lRIajqIpZfvtGx80aZv-UfuJOrcSms1TOXJ9qbrfBk8=">
+            <p>The <label>Qutub Minar </label>consists of five stories of red and grey sandstone. The lowest story, also known as the basement story, was completed during the lifetime of Ghiyath al-Din Muhammad, a sultan of the Ghurid dynasty.
+            It is revetted with twelve semicircular and twelve flanged pilasters that are placed in alternating order.</p>
+            <a href="https://en.wikipedia.org/wiki/Qutb_Minar" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Hawa Mahal</h2>
+            <img src="https://media.istockphoto.com/id/482557081/photo/hawa-mahal-jaipur-india.webp?b=1&s=170667a&w=0&k=20&c=Hw2XyqEWI4jjo_wi7Plhd7NjHfhuvc5AwSD9G40ABPg=">
+            <p>The <label>Hawa Mahal</label>is a five-storey building, and it is the tallest building in the world that has been built without a foundation. It has a curved architecture that leans at an 87 degree angle, 
+            and a pyramidal shape which has helped it stay erect for centuries.The Hawa Mahal is dedicated to Lord Krishna.</p>
+            <a href="https://en.wikipedia.org/wiki/Hawa_hamal" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Victoria Memorial</h2>
+            <img src="https://media.istockphoto.com/id/466240080/photo/victoria-memorial-landmark-in-calcutta-india.webp?b=1&s=170667a&w=0&k=20&c=iZSDix6PkPWrnrMxatQjqQXbODx7TBQnsAAxb1I1DKg=">
+            <p>One of the landmarks of Kolkata, <label>Victoria Memorial</label> is a grand British-era structure built entirely of white marble. Constructed in the Indo-Saracenic revivalist style, 
+            using a mix of British and Mughal elements, the memorial draws influences from Islamic, Venetian, Egyptian and Deccani styles.</p>
+            <a href="https://en.wikipedia.org/wiki/Victoria_Memorial" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>India Gate</h2>
+            <img src="https://media.istockphoto.com/id/472225853/photo/india-gate-new-delhi.webp?b=1&s=170667a&w=0&k=20&c=u2OcFlyRdbvwmqIXl3dp00O60GgDtVPWADyT2BO-7hQ=">
+            <p>The iconic <label>India Gate</label>, an arch gate made using sandstone, is a war memorial situated in the Rajpath area, Delhi. It was built to commemorate the Undivided British Army (also known as British India Army) 
+            soldiers who laid down their lives during the First World War and the Third Anglo-Afghan War of 1919.</p>
+            <a href="https://en.wikipedia.org/wiki/Indian_gate" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Khajuraho Temple</h2>
+            <img src="https://media.istockphoto.com/id/508628776/photo/sunset-over-kandariya-mahadeva-temple.webp?b=1&s=170667a&w=0&k=20&c=b8XnVpyy7hDGgHpBOpXTZ581q6Xqan0IUaGKRcgZRRM=">
+            <p>The <label>Khajuraho </label>Group of Monuments is a group of Hindu temples and Jain temples in Chhatarpur district, Madhya Pradesh, India, about 175 kilometres (109 mi) southeast of Jhansi. They are a UNESCO World Heritage Site. 
+            The temples are famous for their nagara-style architectural symbolism and their erotic sculptures.</p>
+            <a href="https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Jallianwala Bagh</h2>
+            <img src="https://media.istockphoto.com/id/469924336/photo/jallianwala-bagh-memorial.webp?b=1&s=170667a&w=0&k=20&c=F7HVj3v7hkZ6JW24YcmvgjAYf0ebuuqz-uhNzu2Z26I=">
+            <p><label>Jallianwala Bagh </label>is a historic garden and memorial of national importance close to the Golden Temple complex in Amritsar, Punjab, India, preserved in the memory of those wounded and 
+            killed in the Jallianwala Bagh Massacre that took place on the site on the festival of Baisakhi Day, 13 April 1919.</p>
+            <a href="https://en.wikipedia.org/wiki/Jallianwala_Bagh" target="_blank"><button>View more</button></a>
+        </div>
+        <div class="box">
+            <h2>Mahabodhi Temple</h2>
+            <img src="https://media.istockphoto.com/id/172441669/photo/mahabodhi-temple.webp?b=1&s=170667a&w=0&k=20&c=9hKGQLlMWOWf1-1Pp7ZphUoiz7pWiKgOVsbKvp4r7os=">
+            <p>The <label>Mahabodhi Temple </label>is one of the oldest brick temples in India. The original structure, later replaced, was built by the Mauryan emperor Ashoka (died c. 238 bce), 
+             one of Buddhism's most important proselytes, to commemorate the Buddha's Enlightenment. The temple is 55 metres (180 feet) in height.20 Jan 2024.</p>
+             <a href="https://en.wikipedia.org/wiki/Mahabodhi_Temple" target="_blank"><button>View more</button></a>
+        </div>
+    </div>
+    <footer id="footer">
+        <label>&copy;  Designed And Developed By <b>YERUBANDI RENUKA LAKSHMI</b></label>
+    </footer>
+</body>
+</html>
